@@ -33,3 +33,5 @@
 - [Atajos y ajustes](ES-Shortcuts-and-settings)
 - [Compatibilidad y licencias](ES-Compatibility-and-licenses)
 - [Desarrollo](ES-Development)
+
+- [Scores and acoustic instruments](Scores-and-instruments) · [Partituras e instrumentos](ES-Scores-and-instruments)
